@@ -4,4 +4,4 @@
 
 Site demonstrativ în limba română pentru un cabinet fictiv de psihoterapie. Acest depozit conține versiunea statică publicată prin GitHub Pages.
 
-Design web de **Iulian Petcu**. [Contact pentru un site de cabinet](mailto:petcuiulian@icloud.com)
+**Iulian Petcu · Software Developer.** [Contact pentru un site de cabinet](mailto:petcuiulian@icloud.com)
