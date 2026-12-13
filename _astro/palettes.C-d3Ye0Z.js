@@ -1,0 +1,1 @@
+var e=[{id:`cobalt`,name:`Cobalt`,accent:`#283faf`,paper:`#f7f4ec`},{id:`salvie`,name:`Salvie`,accent:`#21594c`,paper:`#eff3e9`},{id:`lut`,name:`Lut`,accent:`#953f30`,paper:`#fbefe4`}];export{e as t};
