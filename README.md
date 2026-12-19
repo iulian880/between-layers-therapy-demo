@@ -1,15 +1,30 @@
 # Between Layers Therapy
 
-[Deschide site-ul „Între straturi”](https://iulian880.github.io/between-layers-therapy-demo/)
+A Romanian-language website demo for a fictional psychotherapy practice. Visitors can explore interactive illustrations and preview a personalized site for their own practice.
 
-Site demonstrativ în limba română pentru un cabinet fictiv de psihoterapie. Acest depozit conține versiunea statică publicată prin GitHub Pages.
+[Open the live demo](https://iulian880.github.io/between-layers-therapy-demo/)
 
-**Iulian Petcu · Software Developer.** [Contact pentru un site de cabinet](mailto:petcuiulian@icloud.com)
+## Try the demo
 
-## Portretul și temele interactive
+- [Explore therapy topics](https://iulian880.github.io/between-layers-therapy-demo/#abordare) with the tabs, arrow keys or a horizontal swipe. The WebGL 2 particle field responds to the selected topic. Each animation has its own pause control, and reduced-motion mode uses static artwork.
+- [Personalize the cover](https://iulian880.github.io/between-layers-therapy-demo/#proiect) with a practice name, three collages and three color palettes. Include the design in a plain-text brief to download or open in your email app.
 
-[Deschide secțiunea „Cu ce vii azi?”](https://iulian880.github.io/between-layers-therapy-demo/#abordare) și alege o temă sau glisează pe animație. Particulele se rearanjează în timp real cu WebGL 2. Poți opri unda din portret și animația temelor separat. Când vizitatorul preferă mișcare redusă, tema are o ilustrație statică.
+The booking form simulates an appointment locally. It does not reserve a real slot or send a request to a therapist.
 
-## Previzualizare pentru terapeuți
+## Local preview
 
-[Încearcă propriul nume pe copertă](https://iulian880.github.io/between-layers-therapy-demo/#proiect). Poți compara trei colaje și trei palete de culori. Dacă dorești, poți include varianta aleasă în brief. Numele rămâne în pagină până când alegi să descarci documentul sau să deschizi aplicația de e-mail.
+This repository contains the static Astro output deployed to GitHub Pages. The HTML, CSS, JavaScript, fonts and images are ready to serve. No build step is required.
+
+Asset URLs use the `/between-layers-therapy-demo/` prefix. With Python 3 installed, run the following from the **parent directory** of a checkout named `between-layers-therapy-demo`:
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Open [the local demo](http://127.0.0.1:8000/between-layers-therapy-demo/) in a modern browser. Keep `_astro/` and `.nojekyll` in the deployment so GitHub Pages serves the bundled assets.
+
+## Licensing and contact
+
+The bundled fonts include the [DM Sans](fonts/OFL-DM-Sans.txt) and [Instrument Serif](fonts/OFL-Instrument-Serif.txt) licenses. No project-wide license is included.
+
+[Contact Iulian Petcu about a practice website](mailto:petcuiulian@icloud.com)
