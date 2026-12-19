@@ -11,6 +11,14 @@ A Romanian-language website demo for a fictional psychotherapy practice. Visitor
 
 The booking form simulates an appointment locally. It does not reserve a real slot or send a request to a therapist.
 
+## Keyboard navigation on mobile and desktop
+
+The source project has Playwright checks for navigation, layout and reduced motion. I also tested this static export in Chromium at 390 × 844 and 1440 × 960 pixels. With reduced motion on, the right arrow moved focus and selection from **Anxietate** to **Relații**. The left arrow moved back. Both layouts stayed within the viewport.
+
+[Desktop capture](docs/keyboard-1440.png) · [Mobile capture](docs/keyboard-390.png) · [Try the topic tabs](https://iulian880.github.io/between-layers-therapy-demo/#abordare)
+
+<img src="docs/keyboard-1440.png" width="650" alt="The Relații tab has keyboard focus next to the static illustration.">
+
 ## Local preview
 
 This repository contains the static Astro output deployed to GitHub Pages. The HTML, CSS, JavaScript, fonts and images are ready to serve. No build step is required.
